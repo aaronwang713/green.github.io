@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #1c1a17;
+  background: #faf7f2;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, "Noto Sans SC", "Microsoft YaHei", "PingFang SC", system-ui,
+    sans-serif;
+  background: #faf7f2;
+}
+
+::selection {
+  color: #faf7f2;
+  background: #2f5b4f;
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+}
+
+.section-eyebrow {
+  @apply text-xs font-semibold uppercase tracking-[0.18em] text-foundation-copper;
+}
+
+.section-title {
+  @apply mt-4 max-w-3xl text-3xl font-semibold leading-tight text-foundation-ink sm:text-4xl lg:text-5xl;
+}
+
+.section-copy {
+  @apply mt-5 max-w-2xl text-base leading-8 text-foundation-muted;
+}
+
+.field-label {
+  @apply text-sm font-semibold text-foundation-ink;
+}
+
+.field-input {
+  @apply mt-2 w-full rounded-lg border border-stone-200 bg-white px-4 py-3 text-sm text-foundation-ink outline-none transition placeholder:text-stone-400 focus:border-foundation-green focus:ring-4 focus:ring-foundation-sage;
+}
+
+.field-error {
+  @apply mt-2 text-sm text-red-600;
+}
+
+.surface-card {
+  @apply rounded-2xl border border-stone-200/80 bg-white;
+}
+
+.primary-button {
+  @apply inline-flex items-center justify-center rounded-full bg-foundation-green px-6 py-3 text-sm font-semibold text-white transition hover:bg-foundation-deep focus:outline-none focus:ring-4 focus:ring-foundation-sage;
+}
+
+.secondary-button {
+  @apply inline-flex items-center justify-center rounded-full border border-foundation-green/30 px-6 py-3 text-sm font-semibold text-foundation-green transition hover:border-foundation-green hover:bg-white;
+}
